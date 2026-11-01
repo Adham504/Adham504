@@ -1,4 +1,4 @@
-# Adham Ayman
+# Adham Ayman 
 
 Senior Cybersecurity Associate with a background in SOC operations (L1 Analyst).  
 Currently transitioning toward **Cyber Threat Intelligence** analysis and **Cyber Policy** research, with a focus on nation-state threats and the MENA region.
@@ -30,8 +30,10 @@ Currently transitioning toward **Cyber Threat Intelligence** analysis and **Cybe
 | [CTI-Reports](https://github.com/Adham504/CTI-Reports) | Structured threat intelligence reports on nation-state APTs |
 | [secure-civic ](https://github.com/Adham504/secure-civic) | Privacy-conscious Python tool for digital security risk assessment and cyber hygiene for journalists, activists, HRDs, and civil society.  |
 | [pegasus-jordan-cti-report](https://github.com/Adham504/pegasus-jordan-cti-report) | Bilingual CTI report (EN/AR) analyzing the Pegasus spyware campaign against journalists, lawyers, activists, and human rights defenders in Jordan |
+| [adfection-digital-advertising-and-spyware](https://github.com/Adham504/adfection-digital-advertising-and-spyware) | An educational article exploring how digital advertising infrastructure can be exploited to deliver spyware and target devices without user interaction.|
 | [Awesome-OSINT](https://github.com/Adham504/Awesome-OSINT) | Comprehensive OSINT cheat sheet and resource collection |
 | [SentinelThread-Forensics](https://github.com/Adham504/SentinelThread-Forensics) | Python-based forensics tooling |
+
 
 ---
 
