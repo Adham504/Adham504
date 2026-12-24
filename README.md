@@ -26,14 +26,14 @@ Currently transitioning toward **Cyber Threat Intelligence** analysis and **Cybe
 
 | Project | Description |
 |---------|-------------|
+| [ai-soc-triage](https://github.com/Adham504/REPO_NAME) | Deterministic Wazuh post-alert triage pipeline in Python with SQLite TTL caching, local enrichment, OpenRouter fallback, and evidence-grounded AI assessment |
 | [IOCForge](https://github.com/Adham504/iocforge) | Production-ready Threat Intelligence utility — extracts IOCs from multiple file formats, removes false positives, enriches with live TI APIs, and outputs JSON / CSV / HTML reports |
 | [CTI-Reports](https://github.com/Adham504/CTI-Reports) | Structured threat intelligence reports on nation-state APTs |
-| [secure-civic ](https://github.com/Adham504/secure-civic) | Privacy-conscious Python tool for digital security risk assessment and cyber hygiene for journalists, activists, HRDs, and civil society.  |
+| [secure-civic](https://github.com/Adham504/secure-civic) | Privacy-conscious Python tool for digital security risk assessment and cyber hygiene for journalists, activists, HRDs, and civil society |
 | [pegasus-jordan-cti-report](https://github.com/Adham504/pegasus-jordan-cti-report) | Bilingual CTI report (EN/AR) analyzing the Pegasus spyware campaign against journalists, lawyers, activists, and human rights defenders in Jordan |
-| [adfection-digital-advertising-and-spyware](https://github.com/Adham504/adfection-digital-advertising-and-spyware) | An educational article exploring how digital advertising infrastructure can be exploited to deliver spyware and target devices without user interaction.|
+| [adfection-digital-advertising-and-spyware](https://github.com/Adham504/adfection-digital-advertising-and-spyware) | An educational article exploring how digital advertising infrastructure can be exploited to deliver spyware and target devices without user interaction |
 | [Awesome-OSINT](https://github.com/Adham504/Awesome-OSINT) | Comprehensive OSINT cheat sheet and resource collection |
 | [SentinelThread-Forensics](https://github.com/Adham504/SentinelThread-Forensics) | Python-based forensics tooling |
-
 
 ---
 
